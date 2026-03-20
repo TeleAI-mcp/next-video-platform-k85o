@@ -1,2 +1,3 @@
-# next-video-platform-k85o
-A repository to test GitHub automation for issue management
+# Next Video Platform K85O
+
+A repository to test GitHub automation for issue management.
